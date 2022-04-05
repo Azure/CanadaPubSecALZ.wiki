@@ -1,0 +1,20 @@
+# Navigation
+
+- [GC Cloud Guardrails](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/gc-30-day-cloud-guardrails.md)
+- [Azure Policy for Guardrails](https://github.com/Azure/CanadaPubSecALZ/tree/main/docs/policy)
+- [Architecture](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md)
+  - [Security Controls](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#2-security-controls)
+  - [Management Groups](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#3-management-groups)
+  - [Identity](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#4-identity)
+  - [Network](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#5-network)
+  - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#6-logging)
+  - [Tagging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#7-tagging)
+  - [Architecture Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
+    - [Generic Subscription](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/generic-subscription.md)
+    - [Machine Learning](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/machinelearning.md)
+    - [Healthcare](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/healthcare.md)
+  - [Automation](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#9-automation)
+- Azure Deployment
+  - [Azure DevOps Setup Guide](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-setup.md)
+  - [Azure DevOps Scripts](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-scripts.md)
+  - [Azure DevOps Pipelines](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-pipelines.md)
