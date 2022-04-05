@@ -9,7 +9,7 @@
   - [Network](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#5-network)
   - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#6-logging)
   - [Tagging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#7-tagging)
-  - [Architecture Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
+  - [Application Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
     - [Generic Subscription](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/generic-subscription.md)
     - [Machine Learning](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/machinelearning.md)
     - [Healthcare](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/healthcare.md)
