@@ -1,6 +1,6 @@
 # Navigation
 
-- [GC Cloud Guardrails](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/gc-30-day-cloud-guardrails.md)
+- [GC 30-Day Cloud Guardrails](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/gc-30-day-cloud-guardrails.md)
 - [Azure Policy for Guardrails](https://github.com/Azure/CanadaPubSecALZ/tree/main/docs/policy)
 - [Architecture](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md)
   - [Security Controls](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#2-security-controls)
