@@ -10,7 +10,7 @@
   - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#6-logging)
   - [Tagging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#7-tagging)
   - [Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
-    - Infrastructure
+    - Platform
       - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/logging.md)
       - [Hub Networking with Azure Firewall](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/hubnetwork-azfw.md)
       - [Hub Networking with Fortigate Firewalls](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/hubnetwork-nva-fortigate.md)
