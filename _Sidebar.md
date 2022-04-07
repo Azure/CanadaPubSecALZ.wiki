@@ -20,6 +20,6 @@
       - [Healthcare](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/healthcare.md)
   - [Automation](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#9-automation)
 - Azure Deployment
-  - [Azure DevOps Setup Guide](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-setup.md)
-  - [Azure DevOps Pipelines onboarding scripts](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-scripts.md)
+  - [Azure DevOps setup guide](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-setup.md)
   - [Azure DevOps Pipelines onboarding guide](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-pipelines.md)
+  - [Azure DevOps Pipelines onboarding scripts](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-scripts.md) _(optional)_
