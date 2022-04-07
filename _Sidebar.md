@@ -9,10 +9,15 @@
   - [Network](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#5-network)
   - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#6-logging)
   - [Tagging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#7-tagging)
-  - [Application Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
-    - [Generic Subscription](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/generic-subscription.md)
-    - [Machine Learning](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/machinelearning.md)
-    - [Healthcare](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/healthcare.md)
+  - [Patterns (Archetypes)](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#8-archetypes)
+    - Infrastructure
+      - [Logging](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/logging.md)
+      - [Hub Networking with Azure Firewall](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/hubnetwork-azfw.md)
+      - [Hub Networking with Fortigate Firewalls](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/hubnetwork-nva-fortigate.md)
+    - Application
+      - [Generic Subscription](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/generic-subscription.md)
+      - [Machine Learning](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/machinelearning.md)
+      - [Healthcare](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/archetypes/healthcare.md)
   - [Automation](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/architecture.md#9-automation)
 - Azure Deployment
   - [Azure DevOps Setup Guide](https://github.com/Azure/CanadaPubSecALZ/blob/main/docs/onboarding/azure-devops-setup.md)
